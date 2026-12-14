@@ -5,12 +5,12 @@
  "valid_to": null,
  "note": "جميع الأسعار شاملة ضريبة القيمة المضافة",
  "ratio": 1.3687374749498997,
- "generated_at": "2026-12-14T14:01:44.266615+00:00",
+ "generated_at": "2026-12-14T15:05:47.101855+00:00",
  "pages": [
   "assets/pages/p1.webp?v=b43097fa",
   "assets/pages/p2.webp?v=b4a79177",
   "assets/pages/p3.webp?v=537bfc93",
-  "assets/pages/p4.webp?v=8694eef2",
+  "assets/pages/p4.webp?v=b453017f",
   "assets/pages/p5.webp?v=23ea701d",
   "assets/pages/p6.webp?v=e4bfd559",
   "assets/pages/p7.webp?v=adbb3e06",
@@ -509,19 +509,19 @@
    "title": "فيفاء بودرة طلع النخيل 20 جم",
    "price": 1015.45,
    "old": null,
-   "img": "assets/products/e-10614005.webp?v=90193b98",
+   "img": "assets/products/e-10614005.webp?v=6af1b0d6",
    "cat": "العطارة",
    "url": "https://etarashop.com/products/fayfa-powder-tla-alnkhil-honey-products-20g",
    "pid": "52329780642110",
    "price_box": [
     5.41,
-    30.51,
+    31.1,
     24.05,
-    44.13
+    44.72
    ],
    "price_circle": [
     14.729,
-    37.32,
+    37.913,
     18.637
    ],
    "price_bg": "#c2185b",
