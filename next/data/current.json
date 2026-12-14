@@ -1,0 +1,1070 @@
+{
+ "id": "etara-2027-new-year",
+ "name": "عروض بداية السنة",
+ "valid_from": "2026-12-14",
+ "valid_to": null,
+ "note": "جميع الأسعار شاملة ضريبة القيمة المضافة",
+ "ratio": 1.3687374749498997,
+ "generated_at": "2026-12-14T14:01:44.266615+00:00",
+ "pages": [
+  "assets/pages/p1.webp?v=b43097fa",
+  "assets/pages/p2.webp?v=b4a79177",
+  "assets/pages/p3.webp?v=537bfc93",
+  "assets/pages/p4.webp?v=8694eef2",
+  "assets/pages/p5.webp?v=23ea701d",
+  "assets/pages/p6.webp?v=e4bfd559",
+  "assets/pages/p7.webp?v=adbb3e06",
+  "assets/pages/p8.webp?v=a93f0aea"
+ ],
+ "sections": {
+  "2": "الأكثر طلبًا",
+  "3": "مشروبات",
+  "4": "العطارة",
+  "5": "العناية بالبشرة",
+  "6": "العناية بالجسم",
+  "7": "العناية بالشعر"
+ },
+ "sections_short": {
+  "1": "الغلاف",
+  "2": "الأكثر طلبًا",
+  "3": "المشروبات",
+  "4": "العطارة",
+  "5": "البشرة",
+  "6": "الجسم",
+  "7": "الشعر",
+  "8": "المتجر"
+ },
+ "heads": [
+  "مجلة عروض بداية السنة من عطارة شوب: اختيارات أكتر… وفر أكتر",
+  "الأكثر طلبًا: اللي الكل بيطلبه. من أكتر المنتجات المطلوبة في آخر شهرين.",
+  "مشروبات: كوباية وروقان. أعشاب وماتشا وشاي فواكه لكل مزاج.",
+  "العطارة: من خير الأرض. حبوب لقاح ولبان ومستكة من خير الطبيعة.",
+  "العناية بالبشرة: روتين بسيط لوشك. تنضيف وتقشير وتونر وترطيب: اختار اللي يناسبك.",
+  "العناية بالجسم: دلع جسمك. لوشن وكريم وصابونية وليفة مغربية.",
+  "العناية بالشعر: شعرك على مزاجك. صبغات ولوشن وزيت جوجوبا.",
+  "عروضك في عطارة شوب. السعر المعتمد هو سعر المتجر وقت الطلب."
+ ],
+ "hotspots": [
+  {
+   "id": "p1-lotus",
+   "page": 1,
+   "box": [
+    4.01,
+    34.55,
+    95.19,
+    75.55
+   ],
+   "kind": "product",
+   "title": "فيفاء مشروب جذور اللوتس 60 كيس",
+   "price": 799.0,
+   "old": 1095.0,
+   "img": "assets/products/e-10504006.webp?v=82bac3ea",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/fayfa-lotus-root-herbal-drink-60-bag",
+   "pid": "52329764946238",
+   "dup": "e-10504006",
+   "price_box": [
+    14.83,
+    45.97,
+    32.06,
+    58.57
+   ],
+   "price_circle": [
+    23.447,
+    52.269,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء مشروب جذور اللوتس 60 كيس فيفا fayfa fifa لوتس lotus"
+  },
+  {
+   "id": "p1-g1",
+   "page": 1,
+   "box": [
+    79.43,
+    89.9,
+    94.99,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 2,
+   "title": "الأكثر طلبًا"
+  },
+  {
+   "id": "p1-g2",
+   "page": 1,
+   "box": [
+    61.53,
+    89.9,
+    76.41,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 3,
+   "title": "مشروبات"
+  },
+  {
+   "id": "p1-g3",
+   "page": 1,
+   "box": [
+    46.15,
+    89.9,
+    58.51,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 4,
+   "title": "العطارة"
+  },
+  {
+   "id": "p1-g4",
+   "page": 1,
+   "box": [
+    32.22,
+    89.9,
+    43.13,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 5,
+   "title": "العناية بالبشرة"
+  },
+  {
+   "id": "p1-g5",
+   "page": 1,
+   "box": [
+    18.22,
+    89.9,
+    29.19,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 6,
+   "title": "العناية بالجسم"
+  },
+  {
+   "id": "p1-g6",
+   "page": 1,
+   "box": [
+    5.01,
+    89.9,
+    15.19,
+    95.17
+   ],
+   "kind": "goto",
+   "target": 7,
+   "title": "العناية بالشعر"
+  },
+  {
+   "id": "e-10502012",
+   "page": 2,
+   "box": [
+    2.81,
+    17.28,
+    97.19,
+    43.34
+   ],
+   "kind": "product",
+   "title": "بارسا مشروب شوكولاتة بالجينسنج 100 جم",
+   "price": 2300.0,
+   "old": null,
+   "img": "assets/products/e-10502012.webp?v=3cb60050",
+   "cat": "الأكثر طلبًا",
+   "url": "https://etarashop.com/products/barsa-drink-chocolate-aljinsnj-hot-100g",
+   "pid": "52329756000574",
+   "price_box": [
+    51.62,
+    28.4,
+    68.86,
+    41
+   ],
+   "price_circle": [
+    60.239,
+    34.7,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "بارسا مشروب شوكولاتة بالجينسنج 100 جم برسا barsa bersa جينسنج جينسنغ جينسنق جنسنق جنسنج ginseng شيكولاتة شوكلاتة شكولاتة chocolate"
+  },
+  {
+   "id": "e-20309094",
+   "page": 2,
+   "box": [
+    50.5,
+    45.83,
+    94.19,
+    69.4
+   ],
+   "kind": "product",
+   "title": "VIP Apple صبغة شعر أسود 500+500 مل",
+   "price": 1261.37,
+   "old": null,
+   "img": "assets/products/e-20309094.webp?v=39576e4b",
+   "cat": "الأكثر طلبًا",
+   "url": "https://etarashop.com/products/vip-apple-color-hair-black-500-500ml",
+   "pid": "53483817500990",
+   "price_box": [
+    69.36,
+    53.07,
+    87.99,
+    66.69
+   ],
+   "price_circle": [
+    78.676,
+    59.883,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "vip apple صبغة شعر أسود 500+500 مل في اي بي ابل آي أبل فيب dye hair تفاح"
+  },
+  {
+   "id": "e-20309095",
+   "page": 2,
+   "box": [
+    5.81,
+    45.83,
+    49.5,
+    69.4
+   ],
+   "kind": "product",
+   "title": "VIP Apple صبغة شعر بني غامق 500+500 مل",
+   "price": 1261.37,
+   "old": null,
+   "img": "assets/products/e-20309095.webp?v=4962128a",
+   "cat": "الأكثر طلبًا",
+   "url": "https://etarashop.com/products/vip-apple-color-hair-brown-dark-500-500ml",
+   "pid": "53483817664830",
+   "price_box": [
+    12,
+    53.07,
+    30.64,
+    66.69
+   ],
+   "price_circle": [
+    21.322,
+    59.883,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "vip apple صبغة شعر بني غامق 500+500 مل في اي بي ابل آي أبل فيب dye hair تفاح"
+  },
+  {
+   "id": "e-10603104",
+   "page": 2,
+   "box": [
+    51.3,
+    71.89,
+    94.39,
+    95.46
+   ],
+   "kind": "product",
+   "title": "تمريتي كرات التمر بالسمسم والطحينة 550 جم",
+   "price": 790.0,
+   "old": null,
+   "img": "assets/products/e-10603104.webp?v=3420d087",
+   "cat": "الأكثر طلبًا",
+   "url": "https://etarashop.com/products/tamrety-date-balls-with-sesame-and-tahini-filling-550g",
+   "pid": "54793825878334",
+   "price_box": [
+    76.55,
+    81.85,
+    93.79,
+    94.44
+   ],
+   "price_circle": [
+    85.17,
+    88.147,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "تمريتي كرات التمر بالسمسم والطحينة 550 جم سمسم وطحينة تمرتي tamrety tamreti تمر بلح dates"
+  },
+  {
+   "id": "e-20306006",
+   "page": 2,
+   "box": [
+    5.61,
+    71.89,
+    48.7,
+    95.46
+   ],
+   "kind": "product",
+   "title": "تريسمي بخاخ حماية الشعر من الحرارة 236 مل",
+   "price": 1028.0,
+   "old": null,
+   "img": "assets/products/e-20306006.webp?v=382fb75b",
+   "cat": "الأكثر طلبًا",
+   "url": "https://etarashop.com/products/tresemme-spray-hmaih-hair-alhrarh-setting-236ml",
+   "pid": "52329761997118",
+   "price_box": [
+    15.44,
+    79.43,
+    32.67,
+    92.02
+   ],
+   "price_circle": [
+    24.057,
+    85.725,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "تريسمي بخاخ حماية الشعر من الحرارة 236 مل للشعر تريسيمي tresemme tresemmé tresseme spray"
+  },
+  {
+   "id": "e-10504006",
+   "page": 3,
+   "box": [
+    2.81,
+    17.28,
+    97.19,
+    44.8
+   ],
+   "kind": "product",
+   "title": "فيفاء مشروب جذور اللوتس 60 كيس",
+   "price": 799.0,
+   "old": 1095.0,
+   "img": "assets/products/e-10504006.webp?v=82bac3ea",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/fayfa-lotus-root-herbal-drink-60-bag",
+   "pid": "52329764946238",
+   "price_box": [
+    63.84,
+    27.38,
+    81.07,
+    39.97
+   ],
+   "price_circle": [
+    72.454,
+    33.675,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء مشروب جذور اللوتس 60 كيس فيفا fayfa fifa لوتس lotus"
+  },
+  {
+   "id": "e-10501083",
+   "page": 3,
+   "box": [
+    51.3,
+    47,
+    94.39,
+    70.28
+   ],
+   "kind": "product",
+   "title": "ماتشا AOI ياباني 100 جم",
+   "price": 1099.0,
+   "old": null,
+   "img": "assets/products/e-10501083.webp?v=319d26d3",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/matcha-aoi-awi-matsha-iabani-biwr-herbal-drink-100g",
+   "pid": "52329744204094",
+   "price_box": [
+    75.15,
+    54.54,
+    92.38,
+    67.13
+   ],
+   "price_circle": [
+    83.768,
+    60.835,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "ماتشا aoi ياباني 100 جم awi اوي matcha متشا"
+  },
+  {
+   "id": "e-10605058",
+   "page": 3,
+   "box": [
+    5.61,
+    47,
+    48.7,
+    70.28
+   ],
+   "kind": "product",
+   "title": "سايد سائل الجينسنج الأحمر الكوري 30 جم",
+   "price": 2490.0,
+   "old": null,
+   "img": "assets/products/e-10605058.webp?v=f6796793",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/sam-said-sail-aljinsnj-red-alkwri-gold-honey-30g",
+   "pid": "52337172709694",
+   "price_box": [
+    10.65,
+    54.54,
+    27.89,
+    67.13
+   ],
+   "price_circle": [
+    19.268,
+    60.835,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "سايد سائل الجينسنج الأحمر الكوري 30 جم جينسنج سام كوري side said sam جينسنغ جينسنق جنسنق جنسنج ginseng"
+  },
+  {
+   "id": "e-10501077",
+   "page": 3,
+   "box": [
+    51.3,
+    72.33,
+    94.39,
+    95.61
+   ],
+   "kind": "product",
+   "title": "تركو بابا مشروب قطع الرمان 200 جم",
+   "price": 800.0,
+   "old": null,
+   "img": "assets/products/e-10501077.webp?v=f981f607",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/tropicopaba-drink-qta-pomegranate-herbal-200g",
+   "pid": "52329741910334",
+   "price_box": [
+    75.56,
+    79.87,
+    92.79,
+    92.46
+   ],
+   "price_circle": [
+    84.178,
+    86.164,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "تركو بابا مشروب قطع الرمان 200 جم شاي رمان تروبيكو تروبيكوبابا tropicopaba tropico paba pomegranate"
+  },
+  {
+   "id": "e-10501102",
+   "page": 3,
+   "box": [
+    5.61,
+    72.33,
+    48.7,
+    95.61
+   ],
+   "kind": "product",
+   "title": "تركو بابا مشروب التفاح ناعم 300 جم",
+   "price": 750.0,
+   "old": null,
+   "img": "assets/products/e-10501102.webp?v=153b6126",
+   "cat": "مشروبات",
+   "url": "https://etarashop.com/products/tropicopaba-drink-altfah-naam-herbal-300g",
+   "pid": "52329742500158",
+   "price_box": [
+    10.71,
+    79.87,
+    27.94,
+    92.46
+   ],
+   "price_circle": [
+    19.328,
+    86.164,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "تركو بابا مشروب التفاح ناعم 300 جم تفاح بودرة تروبيكو تروبيكوبابا tropicopaba tropico paba apple"
+  },
+  {
+   "id": "e-10614007",
+   "page": 4,
+   "box": [
+    50.5,
+    18.3,
+    95.19,
+    47.73
+   ],
+   "kind": "product",
+   "title": "فيفاء حبوب اللقاح 50 جم",
+   "price": 1026.56,
+   "old": null,
+   "img": "assets/products/e-10614007.webp?v=13a1d785",
+   "cat": "العطارة",
+   "url": "https://etarashop.com/products/fayfa-tablets-allqah-honey-products-50g",
+   "pid": "52329768681790",
+   "price_box": [
+    74.49,
+    29.5,
+    93.13,
+    43.12
+   ],
+   "price_circle": [
+    83.807,
+    36.31,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء حبوب اللقاح 50 جم فيفا fayfa fifa لقاح pollen"
+  },
+  {
+   "id": "e-10614005",
+   "page": 4,
+   "box": [
+    4.81,
+    18.3,
+    49.5,
+    47.73
+   ],
+   "kind": "product",
+   "title": "فيفاء بودرة طلع النخيل 20 جم",
+   "price": 1015.45,
+   "old": null,
+   "img": "assets/products/e-10614005.webp?v=90193b98",
+   "cat": "العطارة",
+   "url": "https://etarashop.com/products/fayfa-powder-tla-alnkhil-honey-products-20g",
+   "pid": "52329780642110",
+   "price_box": [
+    5.41,
+    30.51,
+    24.05,
+    44.13
+   ],
+   "price_circle": [
+    14.729,
+    37.32,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء بودرة طلع النخيل 20 جم فيفا fayfa fifa"
+  },
+  {
+   "id": "e-10102079",
+   "page": 4,
+   "box": [
+    65.73,
+    52.86,
+    95.19,
+    94.88
+   ],
+   "kind": "product",
+   "title": "فيفاء أعشاب بذور الراحة 150 جم",
+   "price": 999.0,
+   "old": null,
+   "img": "assets/products/e-10102079.webp?v=69202839",
+   "cat": "العطارة",
+   "url": "https://etarashop.com/products/fayfa-ashbh-seeds-alrahh-grains-150g",
+   "pid": "52329730933054",
+   "price_box": [
+    71.84,
+    81.99,
+    89.08,
+    94.58
+   ],
+   "price_circle": [
+    80.461,
+    88.287,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء أعشاب بذور الراحة 150 جم فيفا fayfa fifa"
+  },
+  {
+   "id": "e-10104008",
+   "page": 4,
+   "box": [
+    35.27,
+    52.86,
+    64.73,
+    94.88
+   ],
+   "kind": "product",
+   "title": "فيفاء لبان عماني فصوص 28 جم",
+   "price": 458.22,
+   "old": null,
+   "img": "assets/products/e-10104008.webp?v=69b826c5",
+   "cat": "العطارة",
+   "url": "https://etarashop.com/products/fayfa-frankincense-fsws-amani-28g",
+   "pid": "52329758654782",
+   "price_box": [
+    40.68,
+    80.97,
+    59.32,
+    94.58
+   ],
+   "price_circle": [
+    50,
+    87.775,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيفاء لبان عماني فصوص 28 جم فيفا fayfa fifa frankincense"
+  },
+  {
+   "id": "e-10104005",
+   "page": 4,
+   "box": [
+    4.81,
+    52.86,
+    34.27,
+    94.88
+   ],
+   "kind": "product",
+   "title": "خيوس مستكة يونانية 10 جم",
+   "price": 757.11,
+   "old": null,
+   "img": "assets/products/e-10104005.webp?v=9ac62eb6",
+   "cat": "العطارة",
+   "url": "https://etarashop.com/products/khiws-mastika-iwnanih-frankincense-10g",
+   "pid": "52329746956606",
+   "price_box": [
+    10.22,
+    80.97,
+    28.86,
+    94.58
+   ],
+   "price_circle": [
+    19.539,
+    87.775,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "خيوس مستكة يونانية 10 جم chios khios kios مسكة mastic mastika"
+  },
+  {
+   "id": "e-20121003",
+   "page": 5,
+   "box": [
+    50.5,
+    17.72,
+    95.19,
+    53.29
+   ],
+   "kind": "product",
+   "title": "إسكينول منظف للوجه بالليمون 225 مل",
+   "price": 668.96,
+   "old": null,
+   "img": "assets/products/e-20121003.webp?v=be5ebcd7",
+   "cat": "العناية بالبشرة",
+   "url": "https://etarashop.com/products/skinol-cleansing-face-lemon-yellow-cleanser-225ml",
+   "pid": "52329746301246",
+   "price_box": [
+    71.13,
+    29.36,
+    89.77,
+    42.97
+   ],
+   "price_circle": [
+    80.45,
+    36.164,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "إسكينول منظف للوجه بالليمون 225 مل اسكينول سكينول skinol غسول wash cleanser"
+  },
+  {
+   "id": "e-20118001",
+   "page": 5,
+   "box": [
+    4.81,
+    17.72,
+    49.5,
+    53.29
+   ],
+   "kind": "product",
+   "title": "أكيور مقشر للوجه 118 مل",
+   "price": 1223.46,
+   "old": null,
+   "img": "assets/products/e-20118001.webp?v=79a365d2",
+   "cat": "العناية بالبشرة",
+   "url": "https://etarashop.com/products/acure-exfoliating-face-brightening-skin-scrub-118ml",
+   "pid": "52329752068414",
+   "price_box": [
+    12.78,
+    29.36,
+    31.41,
+    42.97
+   ],
+   "price_circle": [
+    22.094,
+    36.164,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "أكيور مقشر للوجه 118 مل اكيور acure سكراب scrub exfoliator"
+  },
+  {
+   "id": "e-20105032",
+   "page": 5,
+   "box": [
+    50.5,
+    57.76,
+    95.19,
+    93.34
+   ],
+   "kind": "product",
+   "title": "ذا أورديناري تونر حمض الجليكوليك 7% 240 مل",
+   "price": 1853.48,
+   "old": null,
+   "img": "assets/products/e-20105032.webp?v=289b047e",
+   "cat": "العناية بالبشرة",
+   "url": "https://etarashop.com/products/the-ordinary-toner-acid-jlikwlik7-llbshrh-face-serum-240ml",
+   "pid": "52329760981310",
+   "price_box": [
+    75.48,
+    70.57,
+    94.12,
+    84.19
+   ],
+   "price_circle": [
+    84.799,
+    77.379,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "ذا أورديناري تونر حمض الجليكوليك 7% 240 مل جليكوليك اورديناري اوردينري the ordinary toner اوردنري glycolic"
+  },
+  {
+   "id": "e-20108030",
+   "page": 5,
+   "box": [
+    4.81,
+    57.76,
+    49.5,
+    93.34
+   ],
+   "kind": "product",
+   "title": "سيتافيل كريم مرطب 450 جم",
+   "price": 1260.0,
+   "old": null,
+   "img": "assets/products/e-20108030.webp?v=a4ae96cd",
+   "cat": "العناية بالبشرة",
+   "url": "https://etarashop.com/products/cetaphil-cream-moisturizing-skin-body-face-450g",
+   "pid": "52329728770366",
+   "price_box": [
+    7.64,
+    74.74,
+    24.88,
+    87.34
+   ],
+   "price_circle": [
+    16.262,
+    81.04,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "سيتافيل كريم مرطب 450 جم سيتافل cetaphil cream ستافيل ترطيب moisturizer"
+  },
+  {
+   "id": "e-20214049",
+   "page": 6,
+   "box": [
+    52.1,
+    17.57,
+    95.19,
+    46.19
+   ],
+   "kind": "product",
+   "title": "يوسرين لوشن للبشرة الخشنة 500 مل",
+   "price": 1599.0,
+   "old": null,
+   "img": "assets/products/e-20214049.webp?v=1ad499b1",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/eucerin-lotion-ltkhfif-khshwnh-skin-body-500ml",
+   "pid": "52329750036798",
+   "price_box": [
+    69.56,
+    25.66,
+    86.79,
+    38.25
+   ],
+   "price_circle": [
+    78.175,
+    31.955,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "يوسرين لوشن للبشرة الخشنة 500 مل يوسيرين اوسيرين eucerin lotion"
+  },
+  {
+   "id": "e-20108051",
+   "page": 6,
+   "box": [
+    4.81,
+    17.57,
+    47.9,
+    46.19
+   ],
+   "kind": "product",
+   "title": "يوسرين كريم للبشرة الخشنة 454 جم",
+   "price": 2141.33,
+   "old": null,
+   "img": "assets/products/e-20108051.webp?v=aa4c47e0",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/eucerin-cream-smoothing-skin-dry-walkhshnh-urea-454g",
+   "pid": "52329778118974",
+   "price_box": [
+    8.31,
+    28.26,
+    26.94,
+    41.87
+   ],
+   "price_circle": [
+    17.624,
+    35.066,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "يوسرين كريم للبشرة الخشنة 454 جم يوسيرين اوسيرين eucerin cream"
+  },
+  {
+   "id": "e-20212005",
+   "page": 6,
+   "box": [
+    51.3,
+    49.93,
+    94.39,
+    71.74
+   ],
+   "kind": "product",
+   "title": "بيوديرما أتوديرم كريم مرطب 500 مل",
+   "price": 1320.0,
+   "old": null,
+   "img": "assets/products/e-20212005.webp?v=a6297519",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/bioderma-cream-moisturizing-nourishing-skin-body-500ml",
+   "pid": "52337186242878",
+   "price_box": [
+    66.93,
+    57.47,
+    84.17,
+    70.06
+   ],
+   "price_circle": [
+    75.551,
+    63.763,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "بيوديرما أتوديرم كريم مرطب 500 مل بايوديرما bioderma cream ترطيب moisturizer"
+  },
+  {
+   "id": "e-20211103",
+   "page": 6,
+   "box": [
+    5.61,
+    49.93,
+    48.7,
+    71.74
+   ],
+   "kind": "product",
+   "title": "دازي صابونية كينتا للجسم 500 جم",
+   "price": 1012.35,
+   "old": null,
+   "img": "assets/products/e-20211103.webp?v=04b07fc7",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/dazi-sabwnih-kinta-brightening-wtbid-skin-body-soap-500g",
+   "pid": "52329764454718",
+   "price_box": [
+    10.66,
+    57.83,
+    29.3,
+    71.45
+   ],
+   "price_circle": [
+    19.979,
+    64.641,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "دازي صابونية كينتا للجسم 500 جم دايزي ديزي dazy dazi صابون صابونة soap"
+  },
+  {
+   "id": "e-20310003",
+   "page": 6,
+   "box": [
+    51.3,
+    73.79,
+    94.39,
+    95.61
+   ],
+   "kind": "product",
+   "title": "جولين كريم تشقير الشعر الزائد 28 جم",
+   "price": 734.94,
+   "old": null,
+   "img": "assets/products/e-20310003.webp?v=e5e41487",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/jwlin-cream-lltshqir-28g",
+   "pid": "53292310397246",
+   "price_box": [
+    70.99,
+    81.7,
+    89.63,
+    95.31
+   ],
+   "price_circle": [
+    80.311,
+    88.507,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "جولين كريم تشقير الشعر الزائد 28 جم جولن jolen cream"
+  },
+  {
+   "id": "e-31308027",
+   "page": 6,
+   "box": [
+    5.61,
+    73.79,
+    48.7,
+    95.61
+   ],
+   "kind": "product",
+   "title": "فيموس ليفة مغربية للجسم",
+   "price": 404.78,
+   "old": null,
+   "img": "assets/products/e-31308027.webp?v=2a25084b",
+   "cat": "العناية بالجسم",
+   "url": "https://etarashop.com/products/famous-allifh-almghrbih-ltqshiraljsm-yay008-loofah",
+   "pid": "52329776251198",
+   "price_box": [
+    10.81,
+    81.04,
+    29.45,
+    94.66
+   ],
+   "price_circle": [
+    20.129,
+    87.848,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "فيموس ليفة مغربية للجسم سوداء فاموس famous لوفة لوفه loofah"
+  },
+  {
+   "id": "e-20307024",
+   "page": 7,
+   "box": [
+    50.5,
+    18.01,
+    95.19,
+    50.73
+   ],
+   "kind": "product",
+   "title": "نيو هير لوشن للشعر 120 مل",
+   "price": 1423.0,
+   "old": null,
+   "img": "assets/products/e-20307024.webp?v=e9e392d4",
+   "cat": "العناية بالشعر",
+   "url": "https://etarashop.com/products/new-hair-lotion-anti-loss-serum-120ml",
+   "pid": "52329742631230",
+   "price_box": [
+    76.58,
+    26.1,
+    93.82,
+    38.69
+   ],
+   "price_circle": [
+    85.2,
+    32.394,
+    17.234
+   ],
+   "price_bg": "#c2185b",
+   "kw": "نيو هير لوشن للشعر 120 مل نيوهير new hair newhair lotion هاير"
+  },
+  {
+   "id": "e-20312027",
+   "page": 7,
+   "box": [
+    4.81,
+    18.01,
+    49.5,
+    50.73
+   ],
+   "kind": "product",
+   "title": "ليزر وايت شامبو صبغة شعر بزيت الأرجان أسود 420 مل",
+   "price": 2201.46,
+   "old": null,
+   "img": "assets/products/e-20312027.webp?v=b6bbd537",
+   "cat": "العناية بالشعر",
+   "url": "https://etarashop.com/products/laser-white-shampoo-color-argan-black-420ml",
+   "pid": "52329775333694",
+   "price_box": [
+    5.98,
+    25.81,
+    24.62,
+    39.42
+   ],
+   "price_circle": [
+    15.299,
+    32.613,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "ليزر وايت شامبو صبغة شعر بزيت الأرجان أسود 420 مل shampoo dye hair"
+  },
+  {
+   "id": "e-20401111",
+   "page": 7,
+   "box": [
+    50.5,
+    57.1,
+    95.19,
+    90.92
+   ],
+   "kind": "product",
+   "title": "ناو سليوشن زيت الجوجوبا 118 مل",
+   "price": 1285.58,
+   "old": null,
+   "img": "assets/products/e-20401111.webp?v=bc1cf18a",
+   "cat": "العناية بالشعر",
+   "url": "https://etarashop.com/products/now-solution-oil-jojoba-cosmetic-oils-118ml",
+   "pid": "52329764192574",
+   "price_box": [
+    67.8,
+    64.9,
+    86.44,
+    78.51
+   ],
+   "price_circle": [
+    77.123,
+    71.706,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "ناو سليوشن زيت الجوجوبا 118 مل now solution زيوت oil جوجوبا jojoba"
+  },
+  {
+   "id": "e-20309002",
+   "page": 7,
+   "box": [
+    4.81,
+    57.1,
+    49.5,
+    90.92
+   ],
+   "kind": "product",
+   "title": "بيجين صبغة شعر اللحية أسود 20 جم",
+   "price": 1098.73,
+   "old": null,
+   "img": "assets/products/e-20309002.webp?v=587a59bc",
+   "cat": "العناية بالشعر",
+   "url": "https://etarashop.com/products/bijin-color-hair-beard-black-20g",
+   "pid": "52329774842174",
+   "price_box": [
+    6.89,
+    64.9,
+    25.53,
+    78.51
+   ],
+   "price_circle": [
+    16.212,
+    71.706,
+    18.637
+   ],
+   "price_bg": "#c2185b",
+   "kw": "بيجين صبغة شعر اللحية أسود 20 جم للرجال لحية dye hair دقن ذقن beard"
+  },
+  {
+   "id": "p8-store",
+   "page": 8,
+   "box": [
+    20.84,
+    48.32,
+    79.16,
+    56.52
+   ],
+   "kind": "store",
+   "title": "اطلب من متجر عطارة شوب"
+  }
+ ]
+}
