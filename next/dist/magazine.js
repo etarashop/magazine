@@ -20,6 +20,10 @@
   dl = ON_STORE ? (window.dataLayer = window.dataLayer || []) : (window.etmDataLayer = window.etmDataLayer || []);
   var QS = new URLSearchParams(location.search);
   var ENTRY = { source: QS.get('utm_source') || (document.referrer ? 'referral' : 'direct'), medium: QS.get('utm_medium') || (QS.get('utm_source') ? '' : 'none'), campaign: QS.get('utm_campaign') || CAMPAIGN };
+  // r9: the store opens in a NEW TAB and the magazine stays open behind it. gtag sends events in batches (about every 5 s); a same-tab jump
+  // lost the last batch (measured on the live preview: the product preview, select_promotion and magazine_product_click never reached GA4).
+  // With the magazine still open, the batch goes out normally. The GA4 linker still adds _gl on the click.
+  function newTab(a) { if (ON_STORE || !a) return; a.target = '_blank'; a.rel = 'noopener'; var l = a.getAttribute('aria-label'); a.setAttribute('aria-label', (l || a.textContent.trim()) + ' (بيفتح في صفحة جديدة)'); }
   function send(ev, o, beacon) {
     if (o.ecommerce) dl.push({ ecommerce: null });   // GTM (store): clear the previous ecommerce object, the GA4 tag reads ecommerce.items
     dl.push(o);
@@ -425,9 +429,9 @@
       if (tip.__h === h.id && tip.className.indexOf('on') > -1) return;
       tip.innerHTML = '<div class="tp">' + (h.img ? '<img src="' + esc(h.img) + '" alt="" width="56" height="56">' : '') + '<span><b>' + esc(h.title) + '</b><span class="pz">' + priceHTML(priceOf(h)) + '</span></span></div>' +
         '<div class="tb"><a class="etm-add view" href="' + esc(h.url) + '">' + I.bag + ' اطلبه من المتجر</a><button type="button" class="etm-sec">التفاصيل</button></div>';
-      var tb = tip.querySelector('.etm-add'), multi = h.variants && h.variants.length > 1;
+      var tb = tip.querySelector('.etm-add'); newTab(tb); var multi = h.variants && h.variants.length > 1;
       if (multi) { tb.className = 'etm-add'; tb.removeAttribute('href'); tb.innerHTML = 'اختار من <bdi>' + h.variants.length + '</bdi> أنواع'; tb.onclick = function () { openSheet(h, 'tooltip', tip.__a); }; }
-      else tb.onclick = function () { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: 'tooltip', item_name: h.title, magazine_page: h.page, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over
+      else tb.onclick = function (ev) { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: 'tooltip', item_name: h.title, magazine_page: h.page, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over
       tip.querySelector('.etm-sec').onclick = function () { openSheet(h, 'tooltip', tip.__a); };
       tip.__h = h.id; tip.__a = a; tip.className = 'etm-tipbox on';
       var r = a.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight, vw = window.innerWidth, gap = 10;
@@ -453,9 +457,9 @@
       setTimeout(function () { var nm = d.querySelector('a.nm'); if (nm && d.querySelector('.etm-add')) nm.tabIndex = -1; }, 0);
       d.innerHTML = '<a class="im" href="' + esc(h.url) + '" tabindex="-1" aria-hidden="true">' + (h.img ? '<img src="' + esc(h.img) + '" alt="" width="88" height="88" loading="lazy">' : '') + '</a><div class="tx"><a class="nm" href="' + esc(h.url) + '"' + (QV ? ' role="button" aria-haspopup="dialog"' : '') + '>' + esc(h.title) + '</a><div class="pz">' + priceHTML(priceOf(h, null)) + '</div></div>' +
         '<button type="button" class="etm-sv' + (inList(h.id) ? ' on' : '') + '" aria-pressed="' + inList(h.id) + '" aria-label="' + (inList(h.id) ? 'شيله من قائمتي' : 'احفظه في قائمتي') + '">' + I.heart + '</button><a class="etm-add view" href="' + esc(h.url) + '" aria-label="اطلبه من المتجر: ' + esc(h.title) + '">' + I.bag + ' اطلبه من المتجر</a>';
-      var b = d.querySelector('.etm-add'), sv = d.querySelector('.etm-sv');
+      var b = d.querySelector('.etm-add'), sv = d.querySelector('.etm-sv'); newTab(b);
       sv.onclick = function (ev) { ev.stopPropagation(); var on = toggleList(h, slot); sv.classList.toggle('on', on); sv.setAttribute('aria-pressed', on); sv.setAttribute('aria-label', on ? 'شيله من قائمتي' : 'احفظه في قائمتي'); };
-      b.onclick = function () { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: slot, item_name: h.title, magazine_page: h.page, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over   // the button only opens the product page on the store
+      b.onclick = function (ev) { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: slot, item_name: h.title, magazine_page: h.page, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over   // the button only opens the product page on the store
       [].forEach.call(d.querySelectorAll('a:not(.etm-add)'), function (a) {
         a.addEventListener('click', function (ev) {
           if (QV && !(ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button)) { ev.preventDefault(); return; }   // plain click: the card handler opens the quick view (which tracks magazine_product_preview)
@@ -487,7 +491,7 @@
       try { localStorage.setItem('etm_hint', '1'); } catch (x) {}
       body.innerHTML = '<button type="button" class="etm-x qx" aria-label="إغلاق">' + I.x + '</button>' +
         '<div class="qv"><div class="qi">' + (h.img ? '<img src="' + esc(h.img) + '" alt="' + esc(h.title) + '">' : '') + '</div><div class="qd">' +
-        '<div class="pz">' + priceHTML(cur, true) + '</div><h4>' + esc(h.title) + '</h4><div class="vat"><span class="cx">' + esc(data.note) + '</span>' + (soon ? '' : '<span class="cx st">' + PRICE_TXT + '</span>') + (!soon && h.sale_until ? '<span class="cx soon">السعر ده لحد <bdi>' + esc(h.sale_until) + '</bdi></span>' : '') + '</div>' +
+        '<div class="pz">' + priceHTML(cur, true) + '</div><h4>' + esc(h.title) + '</h4><div class="vat"><span class="cx">' + esc(data.note) + '</span>' + (h.old_note ? '<span class="cx">' + esc(h.old_note) + '</span>' : '') + (soon ? '' : '<span class="cx st">' + PRICE_TXT + '</span>') + (!soon && h.sale_until ? '<span class="cx soon">السعر ده لحد <bdi>' + esc(h.sale_until) + '</bdi></span>' : '') + '</div>' +
         (soon ? '<p class="etm-na"><b>قريبًا</b> ' + SOON_TXT + '</p>' :
         '<div class="acts">' +
         '<a class="etm-add view" href="' + esc(h.url) + '">' + I.bag + ' اطلبه من المتجر</a>' +
@@ -511,8 +515,8 @@
       }
       body.querySelector('.qx').onclick = function () { closeTop(); };
       if (!soon) {
-      var b = body.querySelector('.etm-add');
-      b.onclick = function () { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: slot, item_name: h.title, magazine_page: h.page, magazine_view: view, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over   // opens the product page on the store
+      var b = body.querySelector('.etm-add'); newTab(b);
+      b.onclick = function (ev) { track('select_promotion', { promotion_name: 'etara-magazine', promotion_id: h.id, creative_slot: slot, item_name: h.title, magazine_page: h.page, magazine_view: view, _h: h }, true); };   // a real link: the browser follows it, so the GA4 linker can carry the visitor over   // opens the product page on the store
       var qh = body.querySelector('.qh'); qh.onclick = function () { var on = toggleList(h, slot); qh.classList.toggle('on', on); qh.setAttribute('aria-pressed', on); qh.querySelector('span').textContent = on ? 'محفوظ' : 'احفظه'; };
       }
       var sib = liveFirst((byPage[h.page] || []).filter(function (x) { return isOffer(x) && x.id !== h.id; }));
@@ -599,7 +603,7 @@
           (function (pp) { sec.querySelector('h5 button').onclick = function () { closeAll(); setTimeout(function () { mark(pp); go(pp); }, 140); }; })(p);
           var wrap = el('div', 'etm-items'); items.forEach(function (h) { wrap.appendChild(item(h, 'drawer')); }); sec.appendChild(wrap); bd.appendChild(sec);
         }
-        var nrm = function (t) { return String(t || '').replace(/[\u0660-\u0669]/g, function (d) { return d.charCodeAt(0) - 0x660; }).replace(/[\u06F0-\u06F9]/g, function (d) { return d.charCodeAt(0) - 0x6F0; }).toLowerCase().replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/\s+/g, ' ').split(' ').map(function (w) { return w.length > 3 ? w.replace(/^(وال|بال|فال|كال|لل|ال)/, '') : w; }).join(' '); };
+        var nrm = function (t) { return String(t || '').replace(/[\u0660-\u0669]/g, function (d) { return d.charCodeAt(0) - 0x660; }).replace(/[\u06F0-\u06F9]/g, function (d) { return d.charCodeAt(0) - 0x6F0; }).toLowerCase().replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ی/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي').replace(/\s+/g, ' ').split(' ').map(function (w) { return w.length > 3 ? w.replace(/^(وال|بال|فال|كال|لل|ال)/, '') : w; }).join(' '); };
         var SYN = { 'كريمات': ['كريم'], 'زيوت': ['زيت'], 'شامبوهات': ['شامبو'], 'سيرم': ['سيروم', 'سيرم'], 'سيروم': ['سيروم', 'سيرم'], 'اوردينري': ['اورديناري', 'اوردينري'], 'اورديناري': ['اورديناري', 'اوردينري'],
           'جنسنج': ['جينسنج', 'جنسنج'], 'جينسينج': ['جينسنج', 'جينسينج'], 'جنسنغ': ['جينسنج'], 'جينسنغ': ['جينسنج'], 'جنسينغ': ['جينسنج'], 'جنسينج': ['جينسنج'], 'جينسينغ': ['جينسنج'], 'جينسنق': ['جينسنج'], 'جنسنق': ['جينسنج'], 'جينسينق': ['جينسنج'], 'جنسينق': ['جينسنج'],
           'دايزي': ['دازي'], 'ديزي': ['دازي'], 'تريسيمي': ['تريسمي'], 'يوسيرين': ['يوسرين'], 'اوسيرين': ['يوسرين'], 'سيتافل': ['سيتافيل'], 'ساكيورا': ['ساكورا'], 'تمرتي': ['تمريتي'], 'شوكولاته': ['شوكولاته', 'شيكولاته'], 'شيكولاته': ['شوكولاته', 'شيكولاته'],
@@ -861,7 +865,7 @@
           a.href = '#p=' + h.target;
           a.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); goal(h, n, 'hotspot'); });
         } else if (h.kind === 'store') {
-          a.href = utm(STORE_URL, 'back_cover'); a.addEventListener('click', function (ev) { ev.stopPropagation(); track('magazine_store_click', { magazine_page: n, creative_slot: 'back_cover' }, true); });
+          a.href = utm(STORE_URL, 'back_cover'); newTab(a); a.addEventListener('click', function (ev) { ev.stopPropagation(); track('magazine_store_click', { magazine_page: n, creative_slot: 'back_cover' }, true); });
         }
         d.appendChild(a);
       });
@@ -1194,7 +1198,7 @@
     var fb = root.querySelector('[data-a="full"]');
     if (!document.documentElement.requestFullscreen) fb.style.display = 'none';
     fb.onclick = function () { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen().catch(function () {}); };
-    if (!ON_STORE) [['header.top a', 'header'], ['footer a', 'footer']].forEach(function (q) { var a = document.querySelector(q[0]); if (!a || a.__etm) return; a.__etm = 1; a.href = utm(a.href, q[1]); a.addEventListener('click', function () { track('magazine_store_click', { magazine_page: readingPage(), creative_slot: q[1] }, true); }); });
+    if (!ON_STORE) [['header.top a', 'header'], ['footer a', 'footer']].forEach(function (q) { var a = document.querySelector(q[0]); if (!a || a.__etm) return; a.__etm = 1; a.href = utm(a.href, q[1]); newTab(a); a.addEventListener('click', function (ev) { track('magazine_store_click', { magazine_page: readingPage(), creative_slot: q[1] }, true); }); });
     var ab = root.querySelector('[data-a="all"]'); if (ab) ab.onclick = openDrawer;
     root.querySelector('[data-a="list"]').onclick = openList; badge();
     var opened1 = 'etm_open_' + (data.id || 'ed'), again = false;
